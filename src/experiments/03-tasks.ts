@@ -21,6 +21,15 @@
 console.log("script start");
 
 // TODO: your timers + promise chains + nextTick here
+    setTimeout(() => {
+        Promise.resolve().then(() => console.log("A-microtask"));
+    }, 0);
+
+    setTimeout(() => console.log("B-macrotask"), 0);
+
+    Promise.resolve().then(() => console.log("C-microtask")).then(() => console.log("D-microtask"));
+
+    process.nextTick(() => console.log("E-nextTick"));
 
 console.log("script end");
 

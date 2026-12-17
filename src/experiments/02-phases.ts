@@ -4,12 +4,12 @@
  * Goal: predict the print order BEFORE running, then run and explain any surprise.
  *
  * >>> WRITE YOUR PREDICTION HERE (order of the 6 logs) before you run: <<<
- *   1.
- *   2.
- *   3.
- *   4.
- *   5.
- *   6.
+ *   1. start
+ *   2. end
+ *   3. nextTick
+ *   4. promise
+ *   5. timeout
+ *   6. immediate
  *
  * Run: npm run exp:2
  * Then compare your prediction to reality and write WHY in notes/week-01.md.
