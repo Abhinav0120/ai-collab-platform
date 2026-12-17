@@ -16,15 +16,24 @@
     "exp:3": "tsx src/experiments/03-tasks.ts",
     "exp:4": "tsx src/experiments/04-streams.ts",
     "exp:5": "tsx src/experiments/05-blocking.ts",
+    "w2:1": "tsx src/experiments/week-02/01-datatypes.ts",
+    "w2:2": "tsx src/experiments/week-02/02-ttl.ts",
+    "w2:3": "tsx src/experiments/week-02/03-cache-aside.ts",
+    "w2:4": "tsx src/experiments/week-02/04-invalidation.ts",
+    "w2:5": "tsx src/experiments/week-02/05-pubsub.ts",
     "lint": "eslint .",
     "format": "prettier --write ."
   },
   "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
     "dotenv": "^18.0.10",
     "express": "^4.19.2",
     "ioredis": "^6.2.0"
   },
   "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.10",
     "@types/express": "^4.17.21",
     "@types/node": "^20.14.0",
     "eslint": "^9.9.0",

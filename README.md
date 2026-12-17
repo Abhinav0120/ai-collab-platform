@@ -26,6 +26,19 @@ npm run exp:5   # blocking the loop + worker-thread fix
 
 Write your learnings in [`notes/week-01.md`](notes/week-01.md).
 
+## Week 2 — Redis
+Experiments live in `src/experiments/week-02/`. Needs Redis on `localhost:6379`.
+
+```bash
+npm run w2:1   # data types: string, hash, list, set
+npm run w2:2   # TTL and expiry
+npm run w2:3   # cache-aside helper: miss vs hit
+npm run w2:4   # stale-read bug and two fixes
+npm run w2:5   # pub/sub and lost messages
+```
+
+Project feature: auth with Redis sessions in `src/auth/`. Notes: [`notes/week-02.md`](notes/week-02.md).
+
 ## Scripts
 | Script | What |
 |---|---|
@@ -35,6 +48,7 @@ Write your learnings in [`notes/week-01.md`](notes/week-01.md).
 | `npm run lint` | ESLint |
 | `npm run format` | Prettier write |
 | `npm run exp:1..5` | Run a Week-1 experiment |
+| `npm run w2:1..5` | Run a Week-2 experiment |
 
 ## Progress
 Tracked in [../PROGRESS.md](../PROGRESS.md) and the visual [../roadmap.html](../roadmap.html).
