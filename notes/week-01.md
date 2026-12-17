@@ -219,7 +219,7 @@
 ## Self-check (say these ALOUD before Week 2)
 Tick a box only after saying the answer aloud without looking.
 
-- [ ] **Why is Node single-threaded but still good at I/O?**
+- [x] **Why is Node single-threaded but still good at I/O?**
   Node runs my JavaScript on one thread, but that thread does not wait for slow
   things. When I read a file, query a database or call an API, Node hands the
   waiting to the operating system or to background threads and moves on to other
@@ -227,7 +227,7 @@ Tick a box only after saying the answer aloud without looking.
   their time waiting, so one thread can serve thousands of users.
   Example: one waiter takes orders from many tables while the kitchen cooks.
 
-- [ ] **Order of `nextTick` vs `Promise` vs `setTimeout` vs `setImmediate` — and why?**
+- [x] **Order of `nextTick` vs `Promise` vs `setTimeout` vs `setImmediate` — and why?**
   1. Normal (sync) code
   2. `process.nextTick`
   3. `Promise.then`
@@ -240,7 +240,7 @@ Tick a box only after saying the answer aloud without looking.
     order. Inside a file or network callback, `setImmediate` always comes first.
   - At the top level of an ES module, promises run before `nextTick` (section 2).
 
-- [ ] **What is backpressure and why do streams matter?**
+- [x] **What is backpressure and why do streams matter?**
   Streams handle data in small pieces instead of loading it all at once, so
   memory stays low even for huge files. Backpressure is the slow side telling
   the fast side to wait. Without it, extra data piles up in memory and can crash
@@ -250,7 +250,7 @@ Tick a box only after saying the answer aloud without looking.
   My numbers: a 183 MB file used 183 MB of buffer memory with `readFile`, but
   only about 31 MB with a stream.
 
-- [ ] **How do you keep an HTTP server responsive during CPU-heavy work?**
+- [x] **How do you keep an HTTP server responsive during CPU-heavy work?**
   Keep the heavy work off the main thread. Use a worker thread (a worker pool in
   real apps), or send the job to a queue that another process handles.
   `async`/`await` alone does not help, because the CPU is busy, not waiting.
